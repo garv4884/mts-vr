@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622137102, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Release the tourniquet
+  m_EditorClassIdentifier: 
+  actionName: Release the tourniquet
+  advancedMode: 0
+  id: d03c2b34-bda3-45c7-8588-1db6111f9526
+  nodePosition: {x: 2720, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 8f374ef3c7afa4348ad9df9618e2519a, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 43706c19c55fcd44cb34f267038b01ad, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps:
+    - rid: 6872604522328359267
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434111622643715
+  isReplicated: 1
+  actionDescription: 
+  removeObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Remove Object
+    actionGameObjectTooltip: The object to be removed
+    advancedMode: 0
+    actionObject: {fileID: 3025545657849998433, guid: c0b5721f460e20948b6838aabf1b48fe, type: 3}
+  axisToLock: 0
+  releaseDistance: 0.1
+  peformOnObjectRelease: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 1141434111622643715
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Tourniquet - pull off to release
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 1
+        targetTextAppearance: 0
+        targetItemLabel: Target
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359267
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: TourniquetOn

@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1424433794, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Pack the cavity
+  m_EditorClassIdentifier: 
+  actionName: Pack the cavity
+  advancedMode: 0
+  id: d07e9e59-b0f1-424a-9a28-b32f5564b6ad
+  nodePosition: {x: 4760, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 7eaa8467b78b77f43941a60d577dd47d, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 7d7dd82c705def04386d92bcf6c3005a, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359186
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417928
+    - rid: 3187494166542417929
+    - rid: 6872604433443193310
+  isReplicated: 1
+  actionDescription: Loosely pack the cavity with ribbon gauze, leaving a tail outside
+    so it drains and is easy to remove.
+  insertObject:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Insert Object
+    actionGameObjectTooltip: The object to be inserted.
+    advancedMode: 0
+    actionObject: {fileID: 7381820918027290451, guid: 523ed59d9870479418d9ad124655a24f, type: 3}
+  finalPosition:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Final Position
+    actionGameObjectTooltip: The final position of the object.
+    advancedMode: 0
+    actionObject: {fileID: 8722013597445049310, guid: bfafecf2e2883a94988e5fe7dc0c8f1c, type: 3}
+  maxInsertAngle: 0
+  insertionType: 1
+  selectedInsertion: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417928
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417929
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193310
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Ribbon gauze - pack loosely into the cavity, tail
+          outside
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359186
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn PackingInSitu
+        what: {fileID: 1022415575327711758, guid: 172a862d3f1b28e48b2a7513fe82ed77, type: 3}
+        objectName: PackingInSitu
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

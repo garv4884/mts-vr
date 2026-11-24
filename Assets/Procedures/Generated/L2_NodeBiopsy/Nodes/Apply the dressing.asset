@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1424433794, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Apply the dressing
+  m_EditorClassIdentifier: 
+  actionName: Apply the dressing
+  advancedMode: 0
+  id: 7c432a19-7a52-472d-b97c-e3400878c8c7
+  nodePosition: {x: 7480, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 4ea375c6dbe8b1c439f564b42f11edbe, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 728733e21e928ba48a654cac91fe154c, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359248
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417928
+    - rid: 3187494166542417929
+    - rid: 6872604433443193310
+  isReplicated: 1
+  actionDescription: Cover the wound with a sterile, non-adherent dressing.
+  insertObject:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Insert Object
+    actionGameObjectTooltip: The object to be inserted.
+    advancedMode: 0
+    actionObject: {fileID: 6970646035236536027, guid: 9b7a764b3e1fad04d98bbb798e7bd7eb, type: 3}
+  finalPosition:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Final Position
+    actionGameObjectTooltip: The final position of the object.
+    advancedMode: 0
+    actionObject: {fileID: 8469015126738563228, guid: 2508c75deef082e44a30c3112ce58252, type: 3}
+  maxInsertAngle: 0
+  insertionType: 1
+  selectedInsertion: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417928
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417929
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193310
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Sterile dressing - place over the wound
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359248
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn DressingOn
+        what: {fileID: 8855946709058546198, guid: 9f99fb236236d95429f3845944ece2ce, type: 3}
+        objectName: DressingOn
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1651076055, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Grasp the cyst with forceps
+  m_EditorClassIdentifier: 
+  actionName: Grasp the cyst with forceps
+  advancedMode: 0
+  id: 8116bd8d-0a6e-40e5-ba90-fe56a45b1af2
+  nodePosition: {x: 3400, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 7c9e90fa970f3b64fa5b1210489b5d38, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 76d3cac123b65f549981ea6ba01737f0, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.GraspSpecimenHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359212
+    - rid: 6872604522328359213
+    - rid: 6872604522328359214
+    - rid: 6872604522328359215
+    - rid: 6872604522328359216
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417921
+    - rid: 3187494166542417925
+    - rid: 6872604433443193309
+  isReplicated: 1
+  actionDescription: 'Deliver the freed cyst in one piece: hold its wall gently with
+    the forceps, never squeeze it (a ruptured cyst recurs).'
+  useObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Object
+    actionGameObjectTooltip: The Object to use
+    advancedMode: 0
+    actionObject: {fileID: 3619993929329520811, guid: 1b7b65703cab749449dc62f430aac874, type: 3}
+  useColliders:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Collider
+    actionGameObjectTooltip: The collider (other object) to iteract with the use
+      object.
+    advancedMode: 0
+    actionGameObjectList:
+    - {fileID: 2663808261884690661, guid: a3772e70f7435e345bc11c8ff2c44706, type: 3}
+  useTime: 0.6
+  hapticsIntensity: 0
+  resetTimerOnExit: 0
+  useColliderIsTrigger: 0
+  requiresActivation: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417921
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 0
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417925
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193309
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Tissue forceps - jaws on the cyst, squeeze (trigger)
+          to grasp and lift
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359212
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: CystDome
+    - rid: 6872604522328359213
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: CystIncised
+    - rid: 6872604522328359214
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: CystDissected
+    - rid: 6872604522328359215
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn CystInForceps
+        what: {fileID: 7805747469840160636, guid: 21c4155c1f724ae48b4d24403b694490, type: 3}
+        objectName: CystInForceps
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 6872604522328359216
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn CystCavity
+        what: {fileID: 3377116980040154065, guid: e4d96a837f6257e4abca342f45c902bb, type: 3}
+        objectName: CystCavity
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

@@ -1,0 +1,25 @@
+{
+  "name": "RokokoMAGESIntegration",
+  "rootNamespace": "OramaVR.RokokoMAGES",
+  "references": [
+    "Rokoko",
+    "Unity.XR.Management",
+    "Unity.InputSystem",
+    "Unity.UGUI",
+    "Unity.TextMeshPro",
+    "MAGES.DeviceManager.Runtime",
+    "MAGES.Hub.Runtime",
+    "MAGES.Interaction.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [
+    "MAGES.Hub.Runtime.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

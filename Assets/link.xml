@@ -1,0 +1,33 @@
+<linker>
+  <!-- Preserve MAGES Interactor reflection targets for IL2CPP builds -->
+  <assembly fullname="MAGES.Interaction.Runtime" preserve="all">
+    <type fullname="MAGES.Interaction.Interactors.BaseControllerInteractor" preserve="all"/>
+  </assembly>
+
+  <!-- Preserve MAGES Device Manager and Companion Driver reflection targets -->
+  <assembly fullname="MAGES.DeviceManager.Runtime" preserve="all">
+    <type fullname="MAGES.DeviceManager.MAGESDeviceManagerV2" preserve="all"/>
+    <type fullname="MAGES.DeviceManager.XRDriver" preserve="all"/>
+  </assembly>
+
+  <!-- Preserve MAGES Hub -->
+  <assembly fullname="MAGES.Hub.Runtime" preserve="all"/>
+
+  <!-- Preserve Rokoko JSON serialization data models and network receivers -->
+  <assembly fullname="Rokoko" preserve="all">
+    <type fullname="Rokoko.Core.LiveFrame_v4" preserve="all"/>
+    <type fullname="Rokoko.Core.SceneFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.ActorFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.CharacterFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.PropFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.BodyFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.ActorJointFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.CharacterJointFrame" preserve="all"/>
+    <type fullname="Rokoko.Core.StudioReceiver" preserve="all"/>
+    <type fullname="Rokoko.Core.UDPReceiver" preserve="all"/>
+    <type fullname="Rokoko.StudioManager" preserve="all"/>
+  </assembly>
+
+  <!-- Preserve Rokoko MAGES Integration types -->
+  <assembly fullname="RokokoMAGESIntegration" preserve="all"/>
+</linker>

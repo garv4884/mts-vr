@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1424433794, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Place the scalpel in the tray
+  m_EditorClassIdentifier: 
+  actionName: Place the scalpel in the tray
+  advancedMode: 0
+  id: a9f0e089-cdaf-4336-a2d4-e5e4503b467e
+  nodePosition: {x: 859.0668, y: 567.19995}
+  nextActions:
+  - {fileID: 11400000, guid: 0c1e35bb0dc5bbf49a0d977d269a4128, type: 2}
+  prevActions: []
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps:
+    - rid: 8650660769078444037
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 8650660769078444038
+    beforeUndoSteps: []
+    afterUndoSteps:
+    - rid: 5510067381557788690
+  effects:
+    effects:
+    - rid: 8650660763192786947
+    - rid: 8650660763192786948
+  isReplicated: 1
+  actionDescription: 
+  insertObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Insert Object
+    actionGameObjectTooltip: The object to be inserted.
+    advancedMode: 0
+    actionObject: {fileID: 7833148477243739317, guid: 5f882da6271bad54784a066ead6e34e4, type: 3}
+  finalPosition:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Final Position
+    actionGameObjectTooltip: The final position of the object.
+    advancedMode: 0
+    actionObject: {fileID: 2647042785146455674, guid: be56c30b28a6f9b4ab5118912d77f46e, type: 3}
+  maxInsertAngle: 0
+  insertionType: 1
+  selectedInsertion: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 5510067381557788690
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy Scalpel Ghost
+        scenePath: ScalpelGhost
+    - rid: 8650660763192786947
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 0
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 8650660763192786948
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Scalpel - put back in the tray
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 1
+        targetTextAppearance: 0
+        targetItemLabel: Place here
+        targetLabelTrajectory: 0
+    - rid: 8650660769078444037
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn
+        what: {fileID: 1443599125608375782, guid: 0d1928f900b789c45a0cf275ea50444a, type: 3}
+        objectName: ScalpelGhost
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 8650660769078444038
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy Scalpel Ghost
+        scenePath: ScalpelGhost

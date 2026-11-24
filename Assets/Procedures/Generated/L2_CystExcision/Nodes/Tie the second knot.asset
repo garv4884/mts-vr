@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1651076055, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Tie the second knot
+  m_EditorClassIdentifier: 
+  actionName: Tie the second knot
+  advancedMode: 0
+  id: aba7f10b-a361-455e-8032-4cc756f4d58f
+  nodePosition: {x: 5780, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: f9d01b1553b77594397b425bd93c9792, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: f921ab539a48c1d44b0638dc0320a827, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359221
+    - rid: 6872604522328359222
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417921
+    - rid: 3187494166542417925
+    - rid: 6872604433443193309
+  isReplicated: 1
+  actionDescription: 'Instrument tie: wrap the thread twice round the driver, then
+    two single throws in opposite directions. Bring the edges together without strangling
+    them.'
+  useObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Object
+    actionGameObjectTooltip: The Object to use
+    advancedMode: 0
+    actionObject: {fileID: 4937423394099458217, guid: 825cbfa9c2e7d004eb3439554c43b9d2, type: 3}
+  useColliders:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Collider
+    actionGameObjectTooltip: The collider (other object) to iteract with the use
+      object.
+    advancedMode: 0
+    actionGameObjectList:
+    - {fileID: 5198924094932491312, guid: 1e5259f8581f9424390ba2ac1259ab19, type: 3}
+  useTime: 1.5
+  hapticsIntensity: 0
+  resetTimerOnExit: 0
+  useColliderIsTrigger: 0
+  requiresActivation: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417921
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 0
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417925
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193309
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Needle driver - tip on the stitch, hold the trigger
+          to tie (instrument tie)
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359221
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: StitchLoop_1
+    - rid: 6872604522328359222
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn SutureKnot_1
+        what: {fileID: 3603657476939603127, guid: a09d95195f446624a99998b5d2fd1e84, type: 3}
+        objectName: SutureKnot_1
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

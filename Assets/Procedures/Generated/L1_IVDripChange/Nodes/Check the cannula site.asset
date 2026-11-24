@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 175751277, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Check the cannula site
+  m_EditorClassIdentifier: 
+  actionName: Check the cannula site
+  advancedMode: 0
+  id: 76ab92fb-d038-46ec-b740-b7927056de8e
+  nodePosition: {x: 3400, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: fe78b498c54eab94699bb62cd59fff32, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 2781d4659f6fdb244b2e20c7fa3fad1c, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434290852331528
+  isReplicated: 1
+  actionDescription: 
+  question: Before restarting the drip, the cannula site is swollen, cool and pale.
+    What do you do?
+  answers:
+  - answerText: Open the clamp fully to clear the line
+    correct: 0
+  - answerText: Keep it stopped, remove the cannula and report
+    correct: 1
+  - answerText: Restart at a slower rate and recheck in an hour
+    correct: 0
+  - answerText: Apply a warm compress and restart the drip
+    correct: 0
+  numberOfAnswers: 1
+  questionUIMode: 0
+  questionUITemplate: {fileID: 0}
+  questionPosition: {x: -3.747, y: 1.731, z: -0.209}
+  questionRotation: {x: -0, y: 0.7154396, z: -0, w: 0.6986746}
+  questionState: 3
+  revealAnswers: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 1141434290852331528
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0

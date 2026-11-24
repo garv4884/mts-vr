@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1651076055, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Express the pus
+  m_EditorClassIdentifier: 
+  actionName: Express the pus
+  advancedMode: 0
+  id: 314bc817-738f-44f6-b910-8ad1501864f1
+  nodePosition: {x: 3400, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 6b1ce09c29725d7459ae10cacce96332, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 8cf6a7e1840c1714290bee4d5b92a5f0, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.RubHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359184
+    - rid: 6872604522328359185
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417921
+    - rid: 3187494166542417925
+    - rid: 6872604433443193309
+  isReplicated: 1
+  actionDescription: Press gently around the incision and wipe the pus away. Send
+    a swab for culture.
+  useObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Object
+    actionGameObjectTooltip: The Object to use
+    advancedMode: 0
+    actionObject: {fileID: 5281896584048760045, guid: 3f8d2482c5862994fa0fec0d34e9a662, type: 3}
+  useColliders:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Collider
+    actionGameObjectTooltip: The collider (other object) to iteract with the use
+      object.
+    advancedMode: 0
+    actionGameObjectList:
+    - {fileID: 8910293735181878723, guid: 26f30a49b55d0b64385ae1836efefa16, type: 3}
+  useTime: 1
+  hapticsIntensity: 0
+  resetTimerOnExit: 0
+  useColliderIsTrigger: 0
+  requiresActivation: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417921
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 0
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417925
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193309
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Gauze - press each yellow spot to drain the pus
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359184
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: AbscessOpen
+    - rid: 6872604522328359185
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn AbscessDrained
+        what: {fileID: 8891171541009480210, guid: 19b8038943c4ecd48a6b30992e7d8c62, type: 3}
+        objectName: AbscessDrained
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

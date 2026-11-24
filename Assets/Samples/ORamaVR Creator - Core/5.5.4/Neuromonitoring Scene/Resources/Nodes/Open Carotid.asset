@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2049503010, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Open Carotid
+  m_EditorClassIdentifier: 
+  actionName: Open Carotid
+  advancedMode: 0
+  id: ec66f52c-b493-4b19-8fe7-bdf8a99fd6ca
+  nodePosition: {x: 3406.9204, y: 10.399994}
+  nextActions:
+  - {fileID: 11400000, guid: 418cbbc90f6996345baf2efde7088fcf, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 2da3be90cdf9ddb49950db4ac058f284, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps:
+    - rid: 3430898025169158208
+    - rid: 3430898025169158209
+    - rid: 3430898025169158212
+    - rid: 19396719995256837
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 3430898025169158213
+    - rid: 3430898025169158215
+    beforeUndoSteps: []
+    afterUndoSteps:
+    - rid: 3430898025169158217
+    - rid: 6876242510878867470
+  effects:
+    effects:
+    - rid: 3430898025169158206
+  isReplicated: 1
+  actionDescription: 
+  objectUsed:
+    destroyOnPerform: 0
+    destroyOnUndo: 0
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Object Used
+    actionGameObjectTooltip: The object to interact with the trajectory
+    advancedMode: 0
+    actionObject: {fileID: 8478563564662122156, guid: 6411a072fafe3154e972d66a9ddb84e6,
+      type: 3}
+  trajectoryLine: {fileID: 6259627800914656854, guid: 6540bfd56b92c1a48b622ddc59fb2edd,
+    type: 3}
+  animatedObject:
+    serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+    cachedName: Thyroidectomy_Demo
+  animatorStateName: CarotidSheathCut
+  animatorStateIndex: 6
+  animatorLayerName: Base Layer
+  animatorLayerIndex: 0
+  requiresActivation: 1
+  sendHapticImpulses: 0
+  hapticImpulseIntensity: 0.5
+  references:
+    version: 2
+    RefIds:
+    - rid: 19396719995256837
+      type: {class: MonitorController/SetMonitorCompletionCountStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Completion Count
+        completed: 6
+        total: 11
+    - rid: 3430898025169158206
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 0
+            value: {r: 0, g: 0, b: 0, a: 0}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+    - rid: 3430898025169158208
+      type: {class: MonitorController/SetMonitorControllerNextActionStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Next Action
+        actionName: Opening the carotid sheath
+    - rid: 3430898025169158209
+      type: {class: MonitorController/SetMonitorControllerToolsStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Tools
+        toolsText: Dissector
+    - rid: 3430898025169158212
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn
+        what: {fileID: 4866848991011600175, guid: 4098e4b8b86a7314f9db101004c9721b,
+          type: 3}
+        objectName: 
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 3430898025169158213
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: OpenCarotidSheathGhost(Clone)
+    - rid: 3430898025169158215
+      type: {class: SetAnimatorPropertyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Set Animator Property
+        sceneObject:
+          serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+          cachedName: Thyroidectomy_Demo
+        propertyName: OpeningCarotidSheath
+        propertyType: 3
+        boolValue: 0
+        floatValue: 0
+        intValue: 0
+    - rid: 3430898025169158217
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: OpenCarotidSheathGhost(Clone)
+    - rid: 6876242510878867470
+      type: {class: SetAnimatorPropertyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Set Animator Property
+        sceneObject:
+          serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+          cachedName: Thyroidectomy_Demo
+        propertyName: MoveThyroid
+        propertyType: 3
+        boolValue: 0
+        floatValue: 0
+        intValue: 0

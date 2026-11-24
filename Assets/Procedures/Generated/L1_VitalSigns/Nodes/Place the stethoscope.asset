@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1424433794, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Place the stethoscope
+  m_EditorClassIdentifier: 
+  actionName: Place the stethoscope
+  advancedMode: 0
+  id: 7fe1bfa0-01cd-4409-a231-ede4d3094243
+  nodePosition: {x: 1700, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: ea6369d5091c0fc428cbca3147184ea5, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: d8c661f22febd8b4fad99027d95c09c5, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359254
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417928
+    - rid: 3187494166542417929
+    - rid: 6872604433443193310
+  isReplicated: 1
+  actionDescription: Place the chest piece over the brachial artery on the inner
+    elbow, below the cuff.
+  insertObject:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Insert Object
+    actionGameObjectTooltip: The object to be inserted.
+    advancedMode: 0
+    actionObject: {fileID: 1218573565967538034, guid: 9a023e1258762a44392ec0a23dcbd78c, type: 3}
+  finalPosition:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Final Position
+    actionGameObjectTooltip: The final position of the object.
+    advancedMode: 0
+    actionObject: {fileID: 5940704167334241243, guid: 4f8c79976d747024bbef6d3ef9b84901, type: 3}
+  maxInsertAngle: 0
+  insertionType: 1
+  selectedInsertion: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417928
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417929
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193310
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Stethoscope - place on the inner elbow, below the
+          cuff
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359254
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn StethoscopeOn
+        what: {fileID: 4313599897801429563, guid: f738ca3c1d777cc4aa95b1639f125aef, type: 3}
+        objectName: StethoscopeOn
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

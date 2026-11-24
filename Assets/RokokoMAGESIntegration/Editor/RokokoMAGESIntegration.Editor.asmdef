@@ -1,0 +1,23 @@
+{
+  "name": "RokokoMAGESIntegration.Editor",
+  "rootNamespace": "OramaVR.RokokoMAGES.Editor",
+  "references": [
+    "RokokoMAGESIntegration",
+    "Rokoko",
+    "MAGES.DeviceManager.Runtime",
+    "MAGES.Hub.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [
+    "MAGES.Hub.Runtime.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

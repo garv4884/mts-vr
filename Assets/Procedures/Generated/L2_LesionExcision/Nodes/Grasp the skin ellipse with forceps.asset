@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1651076055, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Grasp the skin ellipse with forceps
+  m_EditorClassIdentifier: 
+  actionName: Grasp the skin ellipse with forceps
+  advancedMode: 0
+  id: 5252490a-b825-4b5c-8363-799e865980e5
+  nodePosition: {x: 4080, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 6423c50166b059949a9aea3774df35e6, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 4aee6ef50201d8a4b9e5d16aed99a70a, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.GraspSpecimenHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359193
+    - rid: 6872604522328359194
+    - rid: 6872604522328359195
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417921
+    - rid: 3187494166542417925
+    - rid: 6872604433443193309
+  isReplicated: 1
+  actionDescription: Grasp one tip of the ellipse with toothed forceps (never squeeze
+    the lesion itself) and free it at the level of the subcutaneous fat.
+  useObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Object
+    actionGameObjectTooltip: The Object to use
+    advancedMode: 0
+    actionObject: {fileID: 7001399827879843285, guid: e10b9f27a039f7f45aaa1b1cf71f16a7, type: 3}
+  useColliders:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Collider
+    actionGameObjectTooltip: The collider (other object) to iteract with the use
+      object.
+    advancedMode: 0
+    actionGameObjectList:
+    - {fileID: 7313314924782534739, guid: 0e1664a59c084864cbeb2b3827be60c2, type: 3}
+  useTime: 0.6
+  hapticsIntensity: 0
+  resetTimerOnExit: 0
+  useColliderIsTrigger: 0
+  requiresActivation: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417921
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 0
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417925
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193309
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Tissue forceps - jaws on the skin ellipse, squeeze
+          (trigger) to grasp and lift
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359193
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: LesionMole
+    - rid: 6872604522328359194
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn LesionInForceps
+        what: {fileID: 6529832597753975530, guid: 9d7f98e81c713274d893bf5c64e46189, type: 3}
+        objectName: LesionInForceps
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 6872604522328359195
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn ExcisionDefect
+        what: {fileID: 891051676314532362, guid: bcb72c423694eb34cbde7e2b0f97c508, type: 3}
+        objectName: ExcisionDefect
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

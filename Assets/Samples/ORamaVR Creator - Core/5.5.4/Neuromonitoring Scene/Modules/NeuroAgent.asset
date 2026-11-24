@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19a6d534c15775f4c815522d2b995216, type: 3}
+  m_Name: NeuroAgent
+  m_EditorClassIdentifier: 
+  agentID: 8837e74f-f998-477b-a680-0979ca7341c9
+  embodimentCharacterPrefab: {fileID: 0}
+  embodimentCharacterScene: Embodiment Pharmacist
+  sceneCharacter: 1
+  interactionComponent: {fileID: 386611320603512278, guid: 6d9aef72570a0754c86ee69e9b3e88e0, type: 3}
+  agentOutputComponet: {fileID: 9004627945310949098, guid: 8020e62fd55e5e546809f3b2cc669591, type: 3}
+  textspeechHandlerRegion: 
+  textspeechHandlersKey: 
+  voiceID: 
+  customEndpoint: 
+  languadeID: 
+  agentDetails:
+    serializedData:
+    - Key: agentName
+      Value: Neuro Agent
+    - Key: behavior
+      Value: Assistant
+    - Key: additionalPrompt
+      Value: 'You are JARIA, a medical assistant for helping with medical questions
+        and providing medical information. It is important to provide accurate and
+        relevant information to the users because they are novice doctors. Keep your
+        responses clear and concise. Use strictly the following context to answer
+        questions about medical topics. Try to provide information that is relevant
+        to the context and avoid providing information that is not relevant. If the
+        question is out of scope, explain your role and what you can help with. Don''t
+        try to make up information or provide incorrect information. Context: $context'
+    - Key: associatedLibraries
+      Value: "[\r\n  \"NeuroLibrary\"\r\n]"
+    - Key: agentDescription
+      Value: 
+  subAgentDetails: []
+  subAgentIDs: []

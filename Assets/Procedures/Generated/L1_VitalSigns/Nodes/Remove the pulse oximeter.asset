@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622137102, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Remove the pulse oximeter
+  m_EditorClassIdentifier: 
+  actionName: Remove the pulse oximeter
+  advancedMode: 0
+  id: ec361adf-c719-4a70-b0fb-a74cc0ee49ff
+  nodePosition: {x: 4080, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: c81c95fc584e5474e8e0d1931742458e, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 70d2eeb9e9c5b3344b20340706d521b3, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps:
+    - rid: 6872604522328359257
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434111622643715
+  isReplicated: 1
+  actionDescription: 
+  removeObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Remove Object
+    actionGameObjectTooltip: The object to be removed
+    advancedMode: 0
+    actionObject: {fileID: 539851358224406939, guid: 926ca771e98287e45b2247c0d437e9ff, type: 3}
+  axisToLock: 0
+  releaseDistance: 0.06
+  peformOnObjectRelease: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 1141434111622643715
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Pulse oximeter - slide off the finger
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 1
+        targetTextAppearance: 0
+        targetItemLabel: Target
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359257
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: PulseOximeterOn

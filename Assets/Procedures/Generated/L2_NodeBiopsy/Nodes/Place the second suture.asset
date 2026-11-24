@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1651076055, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Place the second suture
+  m_EditorClassIdentifier: 
+  actionName: Place the second suture
+  advancedMode: 0
+  id: d51a6dab-1516-4d82-9c51-6858d01302b2
+  nodePosition: {x: 6460, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 5c77e9e87bd14c44894c45a5f80e6aa1, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 06b2b042eb169e348972161fc5dc26fb, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.StitchHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 6872604522328359242
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 3187494166542417921
+    - rid: 3187494166542417925
+    - rid: 6872604433443193309
+  isReplicated: 1
+  actionDescription: Enter at 90 degrees, the same distance from the edge as the
+    first stitch, and follow the needle's curve.
+  useObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Object
+    actionGameObjectTooltip: The Object to use
+    advancedMode: 0
+    actionObject: {fileID: 2599329294489335974, guid: b75a3b46065062f4c8de3f86136e4ee4, type: 3}
+  useColliders:
+    destroyOnPerform: 1
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Use Collider
+    actionGameObjectTooltip: The collider (other object) to iteract with the use
+      object.
+    advancedMode: 0
+    actionGameObjectList:
+    - {fileID: 3219429732289724130, guid: 38a7f2be6f1b7884c8f713e667613954, type: 3}
+  useTime: 1
+  hapticsIntensity: 0
+  resetTimerOnExit: 0
+  useColliderIsTrigger: 0
+  requiresActivation: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3187494166542417921
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 0
+        targetGhostOverrides: []
+        disableOnHover: 1
+        syncOverNetwork: 0
+    - rid: 3187494166542417925
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0
+    - rid: 6872604433443193309
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Needle driver - in at the first spot, out at the second
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 0
+        targetTextAppearance: 0
+        targetItemLabel: 
+        targetLabelTrajectory: 0
+    - rid: 6872604522328359242
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn StitchLoop_1
+        what: {fileID: 1795377713283405774, guid: 50f6a4c4210bfa649a578b37e1de91b5, type: 3}
+        objectName: StitchLoop_1
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

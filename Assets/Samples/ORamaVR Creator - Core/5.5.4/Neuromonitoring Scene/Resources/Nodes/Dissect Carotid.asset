@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2049503010, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Dissect Carotid
+  m_EditorClassIdentifier: 
+  actionName: Dissect Carotid
+  advancedMode: 0
+  id: 8978cb2e-271c-4b4d-a5e1-1810df49637c
+  nodePosition: {x: 3948.8877, y: 10.400017}
+  nextActions:
+  - {fileID: 11400000, guid: 16e576a3fe89e144a956d5f3716f5eb4, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 616517dc24697594c90b6ddd3797355f, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps:
+    - rid: 3430898033313185793
+    - rid: 3430898033313185794
+    - rid: 3430898033313185795
+    - rid: 3430898033313185796
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 3430898033313185797
+    beforeUndoSteps: []
+    afterUndoSteps:
+    - rid: 3430898033313185798
+    - rid: 6876242510878867471
+  effects:
+    effects:
+    - rid: 3430898033313185792
+  isReplicated: 1
+  actionDescription: 
+  objectUsed:
+    destroyOnPerform: 0
+    destroyOnUndo: 0
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Object Used
+    actionGameObjectTooltip: The object to interact with the trajectory
+    advancedMode: 0
+    actionObject: {fileID: 8478563564662122156, guid: 6411a072fafe3154e972d66a9ddb84e6,
+      type: 3}
+  trajectoryLine: {fileID: 6499904438441535340, guid: 1e53ed247c8b6be40a8c94c80616bc0c,
+    type: 3}
+  animatedObject:
+    serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+    cachedName: Thyroidectomy_Demo
+  animatorStateName: MoveCarotid
+  animatorStateIndex: 9
+  animatorLayerName: Base Layer
+  animatorLayerIndex: 0
+  requiresActivation: 1
+  sendHapticImpulses: 0
+  hapticImpulseIntensity: 0.5
+  references:
+    version: 2
+    RefIds:
+    - rid: 3430898033313185792
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 0
+            value: {r: 0, g: 0, b: 0, a: 0}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+    - rid: 3430898033313185793
+      type: {class: MonitorController/SetMonitorControllerNextActionStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Next Action
+        actionName: Dissection of the vagal nerve.
+    - rid: 3430898033313185794
+      type: {class: MonitorController/SetMonitorControllerToolsStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Tools
+        toolsText: Dissector
+    - rid: 3430898033313185795
+      type: {class: MonitorController/SetMonitorCompletionCountStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Completion Count
+        completed: 7
+        total: 11
+    - rid: 3430898033313185796
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn
+        what: {fileID: 8376149236662713454, guid: 217166eb7bf693c4daada3cbe78c8d2c,
+          type: 3}
+        objectName: 
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 3430898033313185797
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: NerveDissectionNerveGhost(Clone)
+    - rid: 3430898033313185798
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: NerveDissectionNerveGhost(Clone)
+    - rid: 6876242510878867471
+      type: {class: SetAnimatorPropertyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Set Animator Property
+        sceneObject:
+          serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+          cachedName: Thyroidectomy_Demo
+        propertyName: CarotidSheathCut
+        propertyType: 3
+        boolValue: 0
+        floatValue: 0
+        intValue: 0

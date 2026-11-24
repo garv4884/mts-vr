@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1017812009, guid: 1c1a21e1309d25de02b27da979cbb376, type: 3}
+  m_Name: Neuromonitoring
+  m_EditorClassIdentifier: 
+  sceneGraphData: {fileID: 11400000, guid: bf07303a103330e4e9b3a6394c1eaa5a, type: 2}
+  sceneGraphv2Data: {fileID: 0}
+  userAuthenticationModule: {fileID: 11400000, guid: 5e16b74e58068ff499f698416d9d4777, type: 2}
+  dataContainerModule: {fileID: 11400000, guid: ef1e866b1e7c2fc4f8c5e2cca70c5df1, type: 2}
+  interactionSystemModule: {fileID: 11400000, guid: e58fefd6ddb1b1b4abb4277feed77a5f, type: 2}
+  networkingModule: {fileID: 11400000, guid: c2c0ce1a6c42a754b9f4db6fc62de816, type: 2}
+  analyticsModule: {fileID: 11400000, guid: 6904ad4de05228542b6bea179c7b0baa, type: 2}
+  genAIModule: {fileID: 11400000, guid: e85260689ac04c40a24d75d0907dcffa, type: 2}
+  deviceManagerModule: {fileID: 11400000, guid: 6a1dc72a08d196e4b9180daf173f1ea2, type: 2}
+  sceneGraphModule: {fileID: 11400000, guid: 6176fab5f7125174592997733a6df01e, type: 2}
+  extraModules:
+  - {fileID: 11400000, guid: a2c0c8e9a825e0447b4669b96d06ee3c, type: 2}
+  - {fileID: 11400000, guid: 587c50da88da59343ba8491ab1bf33e2, type: 2}
+  - {fileID: 11400000, guid: f1d9ff4915c68b942822ecdab1b53751, type: 2}
+  theme: {fileID: 11400000, guid: 2c7d5410e1c538543ae8f9423438f610, type: 2}
+  rig: {fileID: 0}

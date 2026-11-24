@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 175751277, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Consent and time-out
+  m_EditorClassIdentifier: 
+  actionName: Consent and time-out
+  advancedMode: 0
+  id: 46f648e0-a3e0-475f-a6ca-d02dd51a7312
+  nodePosition: {x: 340, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: ef3b62b38c6b77844b354627a45f419c, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: fd9ff6984827faf4ca66b50b0652bcc4, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434290852331528
+  isReplicated: 1
+  actionDescription: 
+  question: Before starting the excision, what must be confirmed?
+  answers:
+  - answerText: Consent, identity, site, allergies and anticoagulants
+    correct: 1
+  - answerText: Identity, fasting status and blood group
+    correct: 0
+  - answerText: Consent and the planned type of dressing
+    correct: 0
+  - answerText: Site marking and the instrument count only
+    correct: 0
+  numberOfAnswers: 1
+  questionUIMode: 0
+  questionUITemplate: {fileID: 0}
+  questionPosition: {x: -3.747, y: 1.731, z: -0.209}
+  questionRotation: {x: -0, y: 0.7154396, z: -0, w: 0.6986746}
+  questionState: 3
+  revealAnswers: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 1141434290852331528
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0

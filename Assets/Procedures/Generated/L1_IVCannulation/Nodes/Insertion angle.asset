@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 175751277, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Insertion angle
+  m_EditorClassIdentifier: 
+  actionName: Insertion angle
+  advancedMode: 0
+  id: 6cca8280-af69-4fa7-a495-28d07a34bafe
+  nodePosition: {x: 5100, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 221a7fd854ba0d2419901abf24dcf8b4, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: a8393b0154d7bc744acc69f214ad088c, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434290852331528
+  isReplicated: 1
+  actionDescription: 
+  question: At what angle is a peripheral IV cannula normally inserted?
+  answers:
+  - answerText: 45-60 degrees
+    correct: 0
+  - answerText: 90 degrees
+    correct: 0
+  - answerText: Under 5 degrees
+    correct: 0
+  - answerText: 15-30 degrees
+    correct: 1
+  numberOfAnswers: 1
+  questionUIMode: 0
+  questionUITemplate: {fileID: 0}
+  questionPosition: {x: -3.747, y: 1.731, z: -0.209}
+  questionRotation: {x: -0, y: 0.7154396, z: -0, w: 0.6986746}
+  questionState: 3
+  revealAnswers: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 1141434290852331528
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0

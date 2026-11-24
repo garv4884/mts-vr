@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Samples/ORamaVR Creator - Core/5.5.4/Empty Creator Scene/Scenes/EmptyScene.unity
+    guid: e056e1ed013fa8e439c51c766e628945
+  - enabled: 1
+    path: Assets/Samples/ORamaVR Creator - Core/5.5.4/Vaccine Scene/Scenes/MAGESVaccineScene.unity
+    guid: 26e47f0f53814f84291ac3eca33a6cc2
+  - enabled: 1
+    path: Assets/Samples/ORamaVR Creator - Core/5.5.4/Neuromonitoring Scene/Scenes/Neuromonitoring.unity
+    guid: 2c9d987942978d844a75555709f7993c
+  - enabled: 1
+    path: Assets/Procedures/Generated/L1_VitalSigns/VitalSigns.unity
+    guid: b691e91970204c44eba7230cfdcee13d
+  - enabled: 1
+    path: Assets/Procedures/Generated/L1_IMInjection/IMInjection.unity
+    guid: 23dc508f45f7fef4da480b8f7aaf55ce
+  - enabled: 1
+    path: Assets/Procedures/Generated/L1_WoundDressing/WoundDressing.unity
+    guid: f9bf004672fa83642b5c8bfa55689647
+  - enabled: 1
+    path: Assets/Procedures/Generated/L1_IVCannulation/IVCannulation.unity
+    guid: 4e5cce8fedb2de74b832b67a4641741c
+  - enabled: 1
+    path: Assets/Procedures/Generated/L1_IVDripChange/IVDripChange.unity
+    guid: e83a572ef5c3a9d4dab8311e8d28fc56
+  - enabled: 1
+    path: Assets/Procedures/Generated/L2_LacerationRepair/LacerationRepair.unity
+    guid: fcd984f76a070cc49985e78721213e73
+  - enabled: 1
+    path: Assets/Procedures/Generated/L2_LesionExcision/LesionExcision.unity
+    guid: b15f27f8cbf15544aadb7528762093a2
+  - enabled: 1
+    path: Assets/Procedures/Generated/L2_AbscessDrainage/AbscessDrainage.unity
+    guid: 6d1a4c498dc0b1f48a0b09498076cc41
+  - enabled: 1
+    path: Assets/Procedures/Generated/L2_CystExcision/CystExcision.unity
+    guid: 0760507b6e714ac44a2f20124f92d539
+  - enabled: 1
+    path: Assets/Procedures/Generated/L2_NodeBiopsy/NodeBiopsy.unity
+    guid: 4a9a6a4a4f8fb0746ac5494d6f84cd2a
+  - enabled: 1
+    path: Assets/Procedures/Generated/L3_RoboticSurgery/RoboticSurgery.unity
+    guid: 33fa9336cf9a4cd4a968bee6ea778412
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 37a3d606fe8d1f64881254445896e71e, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b3143980e87259543bac833c24d268e7, type: 2}

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1963744859, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Remove gloves and clean your hands
+  m_EditorClassIdentifier: 
+  actionName: Remove gloves and clean your hands
+  advancedMode: 0
+  id: 166da4f1-f796-4992-ac1d-82d32722e99f
+  nodePosition: {x: 7480, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: fdd1fb98ee6ebaa4390baeb0ba098671, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 990fd599734637740992e8b78a940364, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.PressableHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  - OramaVR.Procedures.GloveOffHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  - OramaVR.Procedures.HandRubHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434111622643720
+  isReplicated: 1
+  actionDescription: Peel the gloves off inside out without touching their outer
+    surface, discard them as clinical waste, then perform hand hygiene.
+  activateObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Activate Object
+    actionGameObjectTooltip: The object to be Activated
+    advancedMode: 0
+    actionObject: {fileID: 7730576336727975898, guid: b94d7edf7d57af343867c1b5d349a513, type: 3}
+  numberOfActivations: 1000
+  hapticFeedback: 1
+  hapticFeedbackIntensity: 1
+  activateOnPress: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 1141434111622643720
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: 'Gloves off into clinical waste - then hand rub: spray
+          once, rub hands'
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 1
+        targetTextAppearance: 0
+        targetItemLabel: Target
+        targetLabelTrajectory: 0

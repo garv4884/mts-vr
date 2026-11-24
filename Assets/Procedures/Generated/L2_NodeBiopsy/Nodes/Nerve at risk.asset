@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 175751277, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Nerve at risk
+  m_EditorClassIdentifier: 
+  actionName: Nerve at risk
+  advancedMode: 0
+  id: f7dc1566-ef98-4e97-80cb-c213fa2152db
+  nodePosition: {x: 8160, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 73b424477c4faa54ebbda19715f664d9, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 4ea375c6dbe8b1c439f564b42f11edbe, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.QuestionFaceHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434290852331528
+  isReplicated: 1
+  actionDescription: 
+  question: Had the node been in the posterior triangle instead, which nerve would
+    be most at risk?
+  answers:
+  - answerText: Phrenic nerve
+    correct: 0
+  - answerText: Vagus nerve
+    correct: 0
+  - answerText: Marginal mandibular nerve
+    correct: 0
+  - answerText: Spinal accessory nerve
+    correct: 1
+  numberOfAnswers: 1
+  questionUIMode: 0
+  questionUITemplate: {fileID: 0}
+  questionPosition: {x: -4.64, y: 1.62, z: 3.39}
+  questionRotation: {x: -0, y: 0.7154396, z: -0, w: 0.6986746}
+  questionState: 3
+  revealAnswers: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 1141434290852331528
+      type: {class: ArrowEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          arrowPrefab:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        limitArrows: 1
+        arrowLimit: 0

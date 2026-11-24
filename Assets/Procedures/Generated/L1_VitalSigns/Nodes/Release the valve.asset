@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1963744859, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Release the valve
+  m_EditorClassIdentifier: 
+  actionName: Release the valve
+  advancedMode: 0
+  id: d889cedd-f016-4fcc-b1f4-d4ef345a000e
+  nodePosition: {x: 2380, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: 93abb2e79d09c9940b02b719accf5f81, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: ea6369d5091c0fc428cbca3147184ea5, type: 2}
+  attachedScripts:
+  - OramaVR.Procedures.FreezeInPlaceHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  - OramaVR.Procedures.VitalsBPHook, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps: []
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects:
+    - rid: 1141434111622643720
+  isReplicated: 1
+  actionDescription: Open the valve slowly; the first and last sounds you hear are
+    the systolic and diastolic pressures.
+  activateObject:
+    destroyOnPerform: 0
+    destroyOnUndo: 1
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Activate Object
+    actionGameObjectTooltip: The object to be Activated
+    advancedMode: 0
+    actionObject: {fileID: 3524981750748593710, guid: 1b1b98bdfb122a04e998e86045416082, type: 3}
+  numberOfActivations: 1
+  hapticFeedback: 1
+  hapticFeedbackIntensity: 1
+  activateOnPress: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 1141434111622643720
+      type: {class: LabelEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        labelData:
+          font:
+            isOverridden: 0
+            value:
+              rid: -2
+        showOnInteractable: 1
+        interactableItemLabel: Bulb valve - press once to release slowly and listen
+        interactableTextAppearance: 3
+        interactableLabelTrajectory: 0
+        showOnTarget: 1
+        targetTextAppearance: 0
+        targetItemLabel: Target
+        targetLabelTrajectory: 0

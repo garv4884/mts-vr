@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1017812009, guid: 1c1a21e1309d25de02b27da979cbb376, type: 3}
+  m_Name: L2_LacerationRepair Project
+  m_EditorClassIdentifier: 
+  sceneGraphData: {fileID: 11400000, guid: 259437a08edda784c91ca2de178ff45f, type: 2}
+  sceneGraphv2Data: {fileID: 0}
+  userAuthenticationModule: {fileID: 11400000, guid: de52481d628da904795655cdf62f017e, type: 2}
+  dataContainerModule: {fileID: 11400000, guid: 03eceb91a5ee48c4aabeea740d3e9484, type: 2}
+  interactionSystemModule: {fileID: 11400000, guid: 36c288c8ad269784ea42dd4508927374, type: 2}
+  networkingModule: {fileID: 11400000, guid: 2bf826422811b644395a704f4c75722b, type: 2}
+  analyticsModule: {fileID: 11400000, guid: 766da6a2d1631da4cabe9460f833d3fa, type: 2}
+  genAIModule: {fileID: 11400000, guid: 870f8b3b0a364eaab7a391d8caed9ee2, type: 2}
+  deviceManagerModule: {fileID: 11400000, guid: 47e590a7a788d0f41bde5f4541ef7b8e, type: 2}
+  sceneGraphModule: {fileID: 11400000, guid: 52ca1d12081ea5b4497229b65cef313d, type: 2}
+  extraModules:
+  - {fileID: 11400000, guid: 83fa810fb2ad8f84a87ec2cf39e37805, type: 2}
+  - {fileID: 11400000, guid: 59bbea6ce7435c5439c100e004791261, type: 2}
+  - {fileID: 11400000, guid: 587c50da88da59343ba8491ab1bf33e2, type: 2}
+  theme: {fileID: 11400000, guid: 2c7d5410e1c538543ae8f9423438f610, type: 2}
+  rig: {fileID: 0}

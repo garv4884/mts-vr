@@ -1,0 +1,182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2049503010, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Subplastimal Incision
+  m_EditorClassIdentifier: 
+  actionName: Subplastimal Incision
+  advancedMode: 0
+  id: b219dc33-130f-4ba9-8661-7d54d0d28cc3
+  nodePosition: {x: 1534.9004, y: 9.999992}
+  nextActions:
+  - {fileID: 11400000, guid: e1df66d129cbdf147865bed39eea4a1d, type: 2}
+  prevActions:
+  - {fileID: 11400000, guid: 622cba591815f01499fecd1746a9d41b, type: 2}
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps:
+    - rid: 3430898025169158170
+    - rid: 3430898025169158171
+    - rid: 3430898025169158172
+    - rid: 3430898025169158174
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 3430898025169158177
+    - rid: 3430898025169158178
+    - rid: 3430898025169158180
+    - rid: 1632449527112007682
+    beforeUndoSteps: []
+    afterUndoSteps:
+    - rid: 3430898025169158182
+    - rid: 3430898025169158183
+    - rid: 6876242510878867466
+  effects:
+    effects:
+    - rid: 19396742896680960
+  isReplicated: 1
+  actionDescription: 
+  objectUsed:
+    destroyOnPerform: 0
+    destroyOnUndo: 0
+    isDestroyOnPerformAvailable: 1
+    isDestroyOnUndoAvailable: 1
+    parentType: 0
+    parentPath: 
+    parentReference:
+      serializedGuid: 00000000000000000000000000000000
+      cachedName: 
+    parentPrefab: {fileID: 0}
+    actionGameObjectLabel: Object Used
+    actionGameObjectTooltip: The object to interact with the trajectory
+    advancedMode: 0
+    actionObject: {fileID: 7094279836168780611, guid: def8247e8eaab254483c076ad43a46e7,
+      type: 3}
+  trajectoryLine: {fileID: 4311455448986213648, guid: c1a11b15198713b4b8f935f24d1a95b0,
+    type: 3}
+  animatedObject:
+    serializedGuid: 00000000000000000000000000000000
+    cachedName: 
+  animatorStateName: Opening Skin-Fat
+  animatorStateIndex: -1
+  animatorLayerName: Base Layer
+  animatorLayerIndex: 0
+  requiresActivation: 1
+  sendHapticImpulses: 0
+  hapticImpulseIntensity: 0.5
+  references:
+    version: 2
+    RefIds:
+    - rid: 19396742896680960
+      type: {class: GhostEffectData, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        theme:
+          color:
+            isOverridden: 1
+            value: {r: 0, g: 1, b: 0, a: 1}
+          material:
+            isOverridden: 0
+            value: {fileID: 0}
+          animation:
+            isOverridden: 0
+            value: {fileID: 0}
+        showOnInteractable: 1
+        showOnTarget: 1
+        targetGhostOverrides: []
+        disableOnHover: 1
+    - rid: 1632449527112007682
+      type: {class: SetAnimatorPropertyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Set Animator Property
+        sceneObject:
+          serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+          cachedName: Thyroidectomy_Demo
+        propertyName: OpeningSkinFat
+        propertyType: 3
+        boolValue: 0
+        floatValue: 0
+        intValue: 0
+    - rid: 3430898025169158170
+      type: {class: MonitorController/SetMonitorControllerNextActionStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Next Action
+        actionName: Elevation of the subplatysmal flap up to the thyroid notch superiorly
+          and sternal notch inferiorly
+    - rid: 3430898025169158171
+      type: {class: MonitorController/SetMonitorControllerToolsStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Controller Tools
+        toolsText: Ligasure
+    - rid: 3430898025169158172
+      type: {class: MonitorController/SetMonitorCompletionCountStep, ns: MAGES.NeuromonitoringScene,
+        asm: Assembly-CSharp}
+      data:
+        description: Set Monitor Completion Count
+        completed: 3
+        total: 11
+    - rid: 3430898025169158174
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn
+        what: {fileID: 869576187184013667, guid: b1e7c7cd1bbe3804584574fe349fbda4,
+          type: 3}
+        objectName: 
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 3430898025169158177
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: Retractors(Clone)
+    - rid: 3430898025169158178
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn
+        what: {fileID: 1185499287217697570, guid: d27f457ac1e1bae429d5144e470d9336,
+          type: 3}
+        objectName: 
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 
+    - rid: 3430898025169158180
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: SubplatysmalFlapIncisionGhost(Clone)
+    - rid: 3430898025169158182
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: SubplastimalPinch(Clone)
+    - rid: 3430898025169158183
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: SubplatysmalFlapIncisionGhost(Clone)
+    - rid: 6876242510878867466
+      type: {class: SetAnimatorPropertyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Set Animator Property
+        sceneObject:
+          serializedGuid: 4e2c236a43f0bf4ca4fb65cbe21fa280
+          cachedName: Thyroidectomy_Demo
+        propertyName: FatCut
+        propertyType: 3
+        boolValue: 0
+        floatValue: 0
+        intValue: 0

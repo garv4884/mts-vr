@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1743869373, guid: dca32fbd7bbe2c25afda7577ebc7ea20, type: 3}
+  m_Name: Operation Start
+  m_EditorClassIdentifier: 
+  actionName: Operation Start
+  advancedMode: 0
+  id: 40463d21-c4b3-430b-ad36-8fd6bcc8b653
+  nodePosition: {x: 0, y: 200}
+  nextActions:
+  - {fileID: 11400000, guid: e5a73bbf677f74347897f7b1225ee75a, type: 2}
+  prevActions: []
+  attachedScripts: []
+  steps:
+    beforeInitializeSteps: []
+    afterInitializeSteps: []
+    beforePerformSteps: []
+    afterPerformSteps:
+    - rid: 3076257892302848000
+    - rid: 3076257892302848001
+    - rid: 3076257892302848002
+    - rid: 6872604522328359261
+    beforeUndoSteps: []
+    afterUndoSteps: []
+  effects:
+    effects: []
+  isReplicated: 1
+  actionDescription: 
+  operationStartUI: {fileID: 6806514524355455648, guid: 212eb4c57a8af914c8c64d215ad64056, type: 3}
+  avatarCustomizationUI: {fileID: 4177023108984992685, guid: ceac3ce2e2eb35745bfa7298cb49236a, type: 3}
+  startObjects: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 3076257892302848000
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: OperationStartMedical(Clone)
+    - rid: 3076257892302848001
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: NetworkingUIMedical(Clone)
+    - rid: 3076257892302848002
+      type: {class: DestroyStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Destroy
+        scenePath: CharacterCustomizationCanvasMedical(Clone)
+    - rid: 6872604522328359261
+      type: {class: SpawnStep, ns: MAGES.SceneGraph, asm: MAGES.SceneGraph.Runtime}
+      data:
+        description: Spawn OldDressingOn
+        what: {fileID: 4406452818296592876, guid: 3b7c3314d08968548b45704bbc30fbb6, type: 3}
+        objectName: OldDressingOn
+        parentType: 0
+        parentScenePath: 
+        parentReference:
+          serializedGuid: 00000000000000000000000000000000
+          cachedName: 

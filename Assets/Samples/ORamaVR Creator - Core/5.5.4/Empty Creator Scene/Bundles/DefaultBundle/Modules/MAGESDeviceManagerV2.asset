@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aafa62b2eba69a74a937e5f527cc09c9, type: 3}
+  m_Name: MAGESDeviceManagerV2
+  m_EditorClassIdentifier: 
+  <DriverOverride>k__BackingField:
+    rid: 7265725951819120640
+  <OnDriverChanged>k__BackingField:
+    m_PersistentCalls:
+      m_Calls: []
+  <OnDriverEvent>k__BackingField:
+    m_PersistentCalls:
+      m_Calls: []
+  currentMode: 2
+  camHeight: 1.5
+  mobileNavigationUI: {fileID: 0}
+  <Drivers>k__BackingField:
+  - rid: 7265725951819120640
+  - rid: 9003132377746636884
+  references:
+    version: 2
+    RefIds:
+    - rid: 7265725951819120640
+      type: {class: XRDriver, ns: MAGES.Drivers.XR, asm: MAGES.Drivers.XR.Runtime}
+      data:
+        <XRLoaderOffsets>k__BackingField:
+        - Loader: OculusLoader
+          HeadOffset:
+            position: {x: 0, y: 0, z: 0}
+            rotation: {x: 0, y: 0, z: 0, w: 1}
+          LeftControllerOffset:
+            position: {x: 0, y: 0, z: 0}
+            rotation: {x: 0, y: 0, z: 0, w: 1}
+          RightControllerOffset:
+            position: {x: 0, y: 0, z: 0}
+            rotation: {x: 0, y: 0, z: 0, w: 1}
+        - Loader: OpenXRLoader
+          HeadOffset:
+            position: {x: 0, y: 0, z: 0}
+            rotation: {x: 0, y: 0, z: 0, w: 1}
+          LeftControllerOffset:
+            position: {x: 0, y: -0.04, z: 0.07}
+            rotation: {x: 0.42261827, y: 0, z: 0, w: 0.9063079}
+          RightControllerOffset:
+            position: {x: 0, y: -0.04, z: 0.07}
+            rotation: {x: 0.42261827, y: 0, z: 0, w: 0.9063079}
+    - rid: 9003132377746636884
+      type: {class: RokokoMAGESDriver, ns: OramaVR.RokokoMAGES, asm: RokokoMAGESIntegration}
+      data:
+        <GraspCurlEnterAngle>k__BackingField: 45
+        <GraspCurlReleaseAngle>k__BackingField: 30
+        <ActivatePinchDistance>k__BackingField: 0.03
+        <PinchReleaseHysteresis>k__BackingField: 0.012
+        <PinchCanGrab>k__BackingField: 1
+        <GestureSmoothingFactor>k__BackingField: 0.5
+        <GestureConfirmFrames>k__BackingField: 2

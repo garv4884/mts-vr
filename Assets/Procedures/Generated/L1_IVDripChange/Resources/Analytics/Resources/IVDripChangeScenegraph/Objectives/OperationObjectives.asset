@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 970764676, guid: 207089db17bfa0d183618047d0b13300, type: 3}
+  m_Name: OperationObjectives
+  m_EditorClassIdentifier: 
+  <ActionsScore>k__BackingField: NaN
+  <ContributeInScore>k__BackingField: 1
+  <AllObjects>k__BackingField:
+    serializedData:
+    - Key: TimeLimitObjective1
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+TimeLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.TimeLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 3
+        <Name>k__BackingField: TimeLimitObjective1
+        <Label>k__BackingField: Time limit
+        <Info>k__BackingField: Finish the operation in less than 8 minutes.
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+    - Key: TimeLimitObjective2
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+TimeLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.TimeLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 3
+        <Name>k__BackingField: TimeLimitObjective2
+        <Label>k__BackingField: Time limit
+        <Info>k__BackingField: Finish the operation in less than 5 minutes.
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+    - Key: ScoreLimitObjective1
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+ScoreLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.ScoreLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 2
+        <Name>k__BackingField: ScoreLimitObjective1
+        <Label>k__BackingField: Score limit
+        <Info>k__BackingField: Finish the operation with a score higher than 90%
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+    - Key: ScoreLimitObjective2
+      Value:
+        <Type>k__BackingField: 0
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+ScoreLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.ScoreLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 2
+        <Name>k__BackingField: ScoreLimitObjective2
+        <Label>k__BackingField: Score limit
+        <Info>k__BackingField: Finish the operation with a score higher than 50%
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+  <TimeLimitObjects>k__BackingField:
+    serializedData:
+    - Key: TimeLimitObjective1
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+TimeLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.TimeLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 3
+        <Name>k__BackingField: TimeLimitObjective1
+        <Label>k__BackingField: Time limit
+        <Info>k__BackingField: Finish the operation in less than 8 minutes.
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+        <Time>k__BackingField: 480
+        <Action>k__BackingField: Entire Operation
+        <Bound>k__BackingField: Upper bound
+    - Key: TimeLimitObjective2
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+TimeLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.TimeLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 3
+        <Name>k__BackingField: TimeLimitObjective2
+        <Label>k__BackingField: Time limit
+        <Info>k__BackingField: Finish the operation in less than 5 minutes.
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+        <Time>k__BackingField: 300
+        <Action>k__BackingField: Entire Operation
+        <Bound>k__BackingField: Upper bound
+  <ScoreLimitObjects>k__BackingField:
+    serializedData:
+    - Key: ScoreLimitObjective1
+      Value:
+        <Type>k__BackingField: 1
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+ScoreLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.ScoreLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 2
+        <Name>k__BackingField: ScoreLimitObjective1
+        <Label>k__BackingField: Score limit
+        <Info>k__BackingField: Finish the operation with a score higher than 90%
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+        <Score>k__BackingField: 90
+        <Action>k__BackingField: Entire Operation
+    - Key: ScoreLimitObjective2
+      Value:
+        <Type>k__BackingField: 0
+        <InternalType>k__BackingField: MAGES.Analytics.AnalyticsTypes+ScoreLimit,
+          MAGES.Analytics.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <InternalTypeUI>k__BackingField: MAGES.Analytics.Editor.ScoreLimitUI, MAGES.Analytics.Editor,
+          Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        <Category>k__BackingField: 2
+        <Name>k__BackingField: ScoreLimitObjective2
+        <Label>k__BackingField: Score limit
+        <Info>k__BackingField: Finish the operation with a score higher than 50%
+        <Penalty>k__BackingField: 0
+        <TypeOfError>k__BackingField: 
+        <Description>k__BackingField: 
+        <Score>k__BackingField: 50
+        <Action>k__BackingField: Entire Operation
+  <ErrorColliderObjects>k__BackingField:
+    serializedData: []
+  <InteractionRestrictionObjects>k__BackingField:
+    serializedData: []
+  <RotationRestrictionObjects>k__BackingField:
+    serializedData: []
+  <RangeOfMotionLimitObjects>k__BackingField:
+    serializedData: []
+  <ErrorAngleObjects>k__BackingField:
+    serializedData: []
+  <PerformedWrongActionObjects>k__BackingField:
+    serializedData: []
+  <DidNotPerformRequiredActionObjects>k__BackingField:
+    serializedData: []
+  <CustomTypeObjects>k__BackingField:
+    serializedData: []
+  <WrongAnswerObjects>k__BackingField:
+    serializedData: []

@@ -66,10 +66,28 @@ namespace Rokoko
 
         #region MonoBehaviour
 
+        /// <summary>Realtime (Time.realtimeSinceStartup) of the last live frame processed, -1 = none yet. [MTS-VR]</summary>
+        public static float LastFrameTime { get; private set; } = -1f;
+
+        /// <summary>Seconds since the last live frame (infinity when none has arrived). [MTS-VR]</summary>
+        public static float SecondsSinceLastFrame => LastFrameTime < 0f ? float.PositiveInfinity : Time.realtimeSinceStartup - LastFrameTime;
+
+        /// <summary>Frames processed since start-up (for diagnostics). [MTS-VR]</summary>
+        public static int FramesReceived { get; private set; }
+
+        /// <summary>
+        /// True while the UDP port is handed to another app (STEVE-VR). No StudioManager binds it until this is
+        /// cleared; then every StudioManager re-binds by itself (also when the first bind failed). [MTS-VR]
+        /// </summary>
+        public static bool PortReleased;
+
+        private float nextBindAttempt;
+
         private void Awake()
         {
-            if (instance == null)
-                instance = this;
+            // Newest manager wins: on a scene change the old one may still exist while the new scene wakes up,
+            // and actors of the new scene must register with the new manager. [MTS-VR]
+            instance = this;
         }
 
         // Start is called before the first frame update
@@ -79,9 +97,8 @@ namespace Rokoko
             studioReceiver.receivePortNumber = receivePort;
             studioReceiver.useLZ4Compression = useLZ4Compression;
             studioReceiver.verbose = receiverVerbose;
-            studioReceiver.Initialize();
-            studioReceiver.StartListening();
             studioReceiver.onStudioDataReceived += StudioReceiver_onStudioDataReceived;
+            TryBind();
 
             if (actorPrefab != null)
                 actors = new PrefabInstancer<string, Actor>(actorPrefab, this.transform);
@@ -98,8 +115,27 @@ namespace Rokoko
             }
         }
 
+        /// <summary>Binds the port and starts listening, unless it is handed off or already bound. [MTS-VR]</summary>
+        public void TryBind()
+        {
+            if (studioReceiver == null || PortReleased || studioReceiver.IsListening()) return;
+            nextBindAttempt = Time.realtimeSinceStartup + 2f;
+            studioReceiver.Initialize();
+            if (studioReceiver.IsBound) studioReceiver.StartListening();
+        }
+
+        /// <summary>Stops listening and frees the port (the receiver can bind again with <see cref="TryBind"/>). [MTS-VR]</summary>
+        public void Unbind()
+        {
+            studioReceiver?.StopListening();
+        }
+
         private void Update()
         {
+            // The port could not be bound (another app still had it) or it was handed back: retry every 2 s. [MTS-VR]
+            if (studioReceiver != null && !PortReleased && !studioReceiver.IsListening() && Time.realtimeSinceStartup >= nextBindAttempt)
+                TryBind();
+
             LiveFrame_v4 latestPacket = null;
             lock (actionsOnMainThread)
             {
@@ -130,13 +166,15 @@ namespace Rokoko
 
         private void OnDestroy()
         {
-            studioReceiver.Dispose();
+            studioReceiver?.Dispose();
+            if (instance == this) instance = null;
         }
 
         #endregion
 
         private void StudioReceiver_onStudioDataReceived(object sender, LiveFrame_v4 e)
         {
+            if (e == null) return; // bad packet: keep the last good one [MTS-VR]
             lock (actionsOnMainThread)
             {
                 packetsToProcess.Clear();
@@ -154,6 +192,10 @@ namespace Rokoko
             
             if (numberOfActors == 0 && numberOfCharacters == 0)
                 return;
+
+            // Live only when the stream carries an actor (Studio streaming with no gloves/suit is not "live"). [MTS-VR]
+            LastFrameTime = Time.realtimeSinceStartup;
+            FramesReceived++;
 
             // Update each actor from live data
             for (int i = 0; i < numberOfActors; i++)

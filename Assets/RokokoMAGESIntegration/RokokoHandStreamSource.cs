@@ -103,6 +103,11 @@ namespace OramaVR.RokokoMAGES
         [Tooltip("When false, completely disconnects hand and torso positions from VR headset movements, keeping hands pinned to the Rokoko rig origin.")]
         [SerializeField] private bool followHeadsetPosition = true;
 
+        [Header("Stream loss")]
+        [Tooltip("Seconds without a Rokoko frame before the hands are handed back to the Quest controllers. " +
+                 "Shorter drop-outs (Wi-Fi hiccups) hold the last glove pose.")]
+        [SerializeField, Min(0.2f)] private float staleAfterSeconds = 1.0f;
+
         [Header("Smoothing")]
         [Tooltip("Exponential smoothing factor for hand position writes (0 = none/instant 1:1, 0.8 = heavy). " +
                  "0.00 recommended for normal controller responsiveness with zero lag.")]
@@ -275,9 +280,18 @@ namespace OramaVR.RokokoMAGES
         /// Returns true when the Newton actor and hand bones are found.
         /// Respects the requireBothHands toggle.
         /// </summary>
-        public bool IsReady => requireBothHands
+        public bool IsReady => HasLiveData && HasHandBones;
+
+        /// <summary>The Newton actor and its hand bones exist (they appear with the first frame and stay after).</summary>
+        public bool HasHandBones => requireBothHands
             ? (leftHand != null && rightHand != null)
             : (leftHand != null || rightHand != null);
+
+        /// <summary>
+        /// A Rokoko frame with an actor arrived within <c>staleAfterSeconds</c>. Without it the glove pose is stale
+        /// (Studio closed, Wi-Fi lost, port handed to STEVE) and the Quest controllers take over the hands.
+        /// </summary>
+        public bool HasLiveData => Rokoko.StudioManager.SecondsSinceLastFrame < staleAfterSeconds;
 
         /// <summary>
         /// Gets the WORLD-SPACE pose for the requested wrist bone from the Rokoko actor.
@@ -440,6 +454,8 @@ namespace OramaVR.RokokoMAGES
             }
 
             Active = this;
+            if (GetComponent<RokokoStreamHint>() == null) gameObject.AddComponent<RokokoStreamHint>();
+            RokokoWifiLock.Ensure();
             Rokoko.Inputs.ActorNewton.HideAllNewtonRenderers = hideNewtonBodyRenderers;
 
             // Position mode / smoothing are taken from the Inspector. (They used to be force-reset here
@@ -642,15 +658,42 @@ namespace OramaVR.RokokoMAGES
             {
                 EnsureRokokoDriverRegistered();
             }
-            if (driveMagesHands && positionMode != HandPositionMode.QuestControllers)
+            bool live = IsReady;
+            if (driveMagesHands && live && positionMode != HandPositionMode.QuestControllers)
             {
                 SetQuestControllerPositionalSuppression(true);
             }
             else
             {
+                // No glove data (yet, or any more): the Quest controllers drive the hands until frames come back.
                 SetQuestControllerPositionalSuppression(false);
             }
-            ApplyRokokoToMagesRig();
+
+            if (live != wasLive)
+            {
+                wasLive = live;
+                leftPoseInitialised = rightPoseInitialised = false; // snap, don't glide, when control changes
+                Debug.Log(live
+                    ? "ROKOKO_MAGES | glove stream live: gloves drive the hands."
+                    : "ROKOKO_MAGES | no glove stream for " + staleAfterSeconds + " s: Quest controllers drive the hands.");
+            }
+
+            if (live) ApplyRokokoToMagesRig();
+            else if (rig != null) FollowControllersWithAnchors(rig);
+        }
+
+        private bool wasLive;
+
+        /// <summary>
+        /// The hand interactors follow the Rokoko hand anchors. While no glove data arrives the anchors copy the
+        /// controller points (which the Quest controllers drive again), so grabbing with the controllers works.
+        /// </summary>
+        private void FollowControllersWithAnchors(Rig rig)
+        {
+            if (leftHandAnchor != null && rig.LeftControllerPoint != null)
+                leftHandAnchor.SetPositionAndRotation(rig.LeftControllerPoint.transform.position, rig.LeftControllerPoint.transform.rotation);
+            if (rightHandAnchor != null && rig.RightControllerPoint != null)
+                rightHandAnchor.SetPositionAndRotation(rig.RightControllerPoint.transform.position, rig.RightControllerPoint.transform.rotation);
         }
 
         private void UpdateBodyOrientation(Rig rig)

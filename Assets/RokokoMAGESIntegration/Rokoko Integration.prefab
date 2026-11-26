@@ -237,8 +237,8 @@ MonoBehaviour:
   positionMode: 0
   useCoilProForPositioning: 0
   followHeadsetPosition: 1
-  positionSmoothing: 0
-  rotationSmoothing: 0
+  positionSmoothing: 0.3
+  rotationSmoothing: 0.3
   headToShoulderDrop: 0.19
   headToNeckBackOffset: 0.08
   handDistanceOffset: 0

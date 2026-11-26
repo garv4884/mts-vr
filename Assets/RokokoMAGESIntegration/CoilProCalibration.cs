@@ -39,8 +39,16 @@ namespace OramaVR.RokokoMAGES
         private Coroutine running;
         private TextMeshPro panel;
 
+        /// <summary>
+        /// Master switch. OFF while the team tests with gloves only / controllers (no Coil Pro), 2026-11-25:
+        /// no calibration prompt ever appears and no saved calibration is used. Set to true to bring it back.
+        /// </summary>
+        public static bool Enabled = false;
+
         /// <summary>A calibration is known (this launch or saved).</summary>
-        public static bool Calibrated { get; private set; }
+        public static bool Calibrated { get => Enabled && calibrated; private set => calibrated = value; }
+
+        private static bool calibrated;
 
         /// <summary>Coil frame yaw relative to the rig / tracking space (degrees about up).</summary>
         public static float YawDeg { get; private set; }
@@ -96,6 +104,7 @@ namespace OramaVR.RokokoMAGES
 
         private void Schedule(bool force)
         {
+            if (!Enabled) return;
             if (!force && doneThisLaunch) return;
             if (running != null) StopCoroutine(running);
             HidePanel();

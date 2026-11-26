@@ -86,7 +86,9 @@ namespace OramaVR.SteveLink
                 task = SelectedTask,
                 input = InputForSteve(),
                 // STEVE turns the glove rotations into its operator frame with this (no second calibration there).
-                coilYaw = OramaVR.RokokoMAGES.CoilProCalibration.Calibrated ? OramaVR.RokokoMAGES.CoilProCalibration.YawDeg : float.NaN,
+                // Only with the Coil Pro: without it the glove rotations are not in the coil's frame.
+                coilYaw = OramaVR.RokokoMAGES.CoilProCalibration.Calibrated && OramaVR.RokokoMAGES.RokokoInputMode.GlovesEnabled && OramaVR.RokokoMAGES.RokokoHandStreamSource.LastUsedCoilPro
+                    ? OramaVR.RokokoMAGES.CoilProCalibration.YawDeg : float.NaN,
             };
             Debug.Log("[SteveLink] launching STEVE: " + request.ToUri());
             return SteveLinkProtocol.Send(request.ToUri(), SteveLinkProtocol.LaunchFile);
@@ -100,6 +102,13 @@ namespace OramaVR.SteveLink
         private static string InputForSteve()
         {
             if (!OramaVR.RokokoMAGES.RokokoInputMode.GlovesEnabled) return "controllers";
+            // Gloves chosen but Rokoko Studio is not streaming to this headset: STEVE would wait for glove data
+            // that never comes, so send it controllers (the hands here fell back to the controllers too).
+            if (Rokoko.StudioManager.SecondsSinceLastFrame > 10f)
+            {
+                Debug.Log("[SteveLink] gloves mode but no Rokoko frames for 10 s: STEVE input = controllers");
+                return "controllers";
+            }
             return OramaVR.RokokoMAGES.RokokoHandStreamSource.LastUsedCoilPro ? "coilpro" : "gloves";
         }
 

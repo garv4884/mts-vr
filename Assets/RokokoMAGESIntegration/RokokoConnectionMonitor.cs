@@ -146,7 +146,7 @@ namespace OramaVR.RokokoMAGES
                 return;
             }
 
-            streamLive    = source.IsReady;
+            streamLive    = source.HasLiveData;
             drivingHands  = streamLive;
             coilProMode   = source.UseCoilProForPositioning;
 
@@ -243,7 +243,9 @@ namespace OramaVR.RokokoMAGES
             string cHands        = handsFound ? green("L + R") : red("MISSING");
             string cFingers      = fingerBoneCount >= 30 ? green($"{fingerBoneCount}/30") : (fingerBoneCount > 0 ? yellow($"{fingerBoneCount}/30") : red($"{fingerBoneCount}/30"));
             string cPositioning  = coilProMode ? green("CoilPro") : yellow("Gloves Only");
-            string cStream       = streamLive ? green("LIVE") : yellow("WAITING");
+            float age = Rokoko.StudioManager.SecondsSinceLastFrame;
+            string cStream       = streamLive ? green($"LIVE ({Rokoko.StudioManager.FramesReceived} frames)")
+                                 : yellow(float.IsInfinity(age) ? $"WAITING on {RokokoStreamHint.LocalIp()}" : $"LOST {age:0}s ago");
             string cMagesRig     = magesRigFound ? green("OK") : red("NOT FOUND");
             string cDriving      = drivingHands ? green("YES") : gray("NO");
 

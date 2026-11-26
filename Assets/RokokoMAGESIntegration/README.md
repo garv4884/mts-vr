@@ -98,10 +98,22 @@ The application can run entirely on a standalone Quest. Rokoko Studio runs on a 
 1. Build the Unity project for **Android / ARM64**, then install the APK on the Quest.
 2. Connect both devices to the **same LAN** (prefer a 5/6 GHz access point, computer on Ethernet).
 3. Give the Quest a static/reserved IP address (e.g. `192.168.1.80`).
-4. In Rokoko Studio → Live Stream → UDP, enter the Quest IP and port `14043`. Match the compression setting (`LZ4` on by default).
-5. Allow outbound UDP port `14043` in the PC firewall.
+4. In Rokoko Studio → Live Stream → Custom (or Unity), enter the Quest IP and port `14043`, data format JSON v3.
+   LZ4 on or off both work (the receiver detects plain JSON).
+5. Allow outbound UDP port `14043` in the PC firewall. The Wi-Fi must allow device-to-device traffic (no "client
+   isolation", which many guest/campus networks use): a phone hotspot or your own router is safest.
 
-`RokokoQuestBuildPreprocessor` automatically forces Android's `INTERNET` permission before each Android build.
+On the headset:
+* If no glove frame arrives for 1 s (Studio not streaming, wrong IP, Wi-Fi lost), the **Quest controllers take over
+  the hands** until frames return, and a hint below the view shows the Quest's IP and port to type into Studio.
+  Shorter drop-outs hold the last glove pose.
+* Before STEVE-VR opens, this app frees UDP 14043 (one app can own the port) and takes it back on return, retrying
+  every 2 s until STEVE has closed. A scene change cannot re-bind the port while STEVE has it.
+* A low-latency Wi-Fi lock is held in Gloves mode, so Android's Wi-Fi power saving does not deliver the frames in
+  bursts (stutter).
+
+`RokokoQuestBuildPreprocessor` forces Android's `INTERNET` permission and `RokokoWifiManifest` adds `WAKE_LOCK`
+(for the Wi-Fi lock) on each Android build.
 
 ## Debugging
 

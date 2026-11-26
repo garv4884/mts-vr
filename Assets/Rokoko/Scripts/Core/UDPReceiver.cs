@@ -14,17 +14,29 @@ namespace Rokoko.Core
         private UdpClient client;
         private Thread thread;
 
+        private bool loggedPortInUse;
+
+        /// <summary>True when the socket is bound (Initialize succeeded and it was not stopped since). [MTS-VR]</summary>
+        public bool IsBound => client != null;
+
         public virtual void Initialize()
         {
+            if (client != null) return; // already bound [MTS-VR]
             try
             {
                 client = new UdpClient(receivePortNumber);
                 client.Client.ReceiveBufferSize = bufferSize * 4;
                 client.Client.SendBufferSize = bufferSize;
+                if (loggedPortInUse) Debug.Log($"UDPReceiver - port {receivePortNumber} bound.");
+                loggedPortInUse = false;
             }
             catch (SocketException)
             {
-                Debug.LogError($"Seem like port:{receivePortNumber} is already in use. Is plugin running already in other application?");
+                client = null;
+                // Logged once; the owner retries (the other app may still be closing). [MTS-VR]
+                if (!loggedPortInUse)
+                    Debug.LogWarning($"Seem like port:{receivePortNumber} is already in use. Is plugin running already in other application? Retrying.");
+                loggedPortInUse = true;
             }
             catch(System.Exception)
             {
@@ -51,9 +63,11 @@ namespace Rokoko.Core
 
         public virtual void StopListening()
         {
+            var c = client;
+            client = null; // ends the listening loop; Initialize can bind again [MTS-VR]
             try
             {
-                client?.Close();
+                c?.Close();
             }
             catch { }
 
@@ -107,17 +121,18 @@ namespace Rokoko.Core
 
         private void ListenToUDP()
         {
-            while (client != null)
+            var c = client; // this thread's socket: a later re-bind gets its own thread [MTS-VR]
+            while (c != null && client == c)
             {
                 try
                 {
                     IPEndPoint endpoint = new IPEndPoint(IPAddress.Any, receivePortNumber);
-                    byte[] data = client.Receive(ref endpoint);
+                    byte[] data = c.Receive(ref endpoint);
 
                     // Fast-drain socket buffer to keep only the newest packet and eliminate cumulative delay:
-                    while (client != null && client.Available > 0)
+                    while (client == c && c.Available > 0)
                     {
-                        data = client.Receive(ref endpoint);
+                        data = c.Receive(ref endpoint);
                     }
 
                     OnDataReceived(data, endpoint);
@@ -127,7 +142,7 @@ namespace Rokoko.Core
                 catch (System.ObjectDisposedException) { break; }
                 catch (System.Exception ex)
                 {
-                    if (client == null) break;
+                    if (client != c) break;
                     Debug.Log(ex.Message);
                 }
             }

@@ -67,12 +67,18 @@ namespace OramaVR.SteveLink
             for (float t = CountdownSeconds; t > 0f; t -= Time.deltaTime)
             {
                 Show("<b>Robotic console</b>\n" + TaskTitle(SteveLink.SelectedTask) +
-                     "\n\nThe da Vinci console opens in " + Mathf.CeilToInt(t) + "...\n<size=60%>Your gloves drive the robot arms. Finish the task to return here for your report.</size>");
+                     "\n\nThe da Vinci console opens in " + Mathf.CeilToInt(t) + "...\n<size=60%>" + DriveHint() + " Finish the task to return here for your report.</size>");
                 yield return null;
             }
 
             LaunchSteve();
         }
+
+        // Same rule as the input sent to STEVE: gloves only when Rokoko Studio is actually streaming to this headset.
+        private static string DriveHint() =>
+            OramaVR.RokokoMAGES.RokokoInputMode.GlovesEnabled && Rokoko.StudioManager.SecondsSinceLastFrame <= 10f
+                ? "Your gloves drive the robot arms."
+                : "Your controllers drive the robot arms (trigger closes the jaws).";
 
         private void LaunchSteve()
         {
@@ -135,11 +141,22 @@ namespace OramaVR.SteveLink
         private void OnApplicationPause(bool paused)
         {
             if (paused) leftApp = true;
+            else BackWithoutResult();
         }
 
         private void OnApplicationFocus(bool focus)
         {
             if (!focus && launchedAt >= 0f) leftApp = true;
+            else if (focus) BackWithoutResult();
+        }
+
+        // The trainee came back before STEVE sent a result (backed out, or switched apps): take the gloves back so
+        // the hands work here (e.g. to press the console again). If STEVE still holds the port, the receiver keeps
+        // retrying until it closes. A result arriving now reclaims the port anyway.
+        private void BackWithoutResult()
+        {
+            if (done || !leftApp || launchedAt < 0f || SteveLink.Result != null) return;
+            RokokoPortRelease.Reclaim();
         }
 
         private void OnResult(SteveResult r)
